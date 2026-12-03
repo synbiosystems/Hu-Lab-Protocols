@@ -29,7 +29,7 @@ If anything you need is not in this sheet, search these companies first (log in 
 
 **Amazon**: In a word document, assemble item names, hyperlinks, ASINs (Amazon Standard Identification Number, available if you scroll down and expand 'Item Details'), prices, quantities, and screenshots of each item. This serves as the quote for later submissions to business office.
 
-**Twist (for gBlocks)**: Refer to `/Common/Wet Lab/G-Block Ordering Instructions.docx <https://docs.google.com/document/d/1fiCchI4QCV9sEl12QHM-Uz92NtXfRSHl/edit>`_.
+**Twist (for gBlocks)**: Exception: Individual lab member's responsibility. Refer to `/Common/Wet Lab/G-Block Ordering Instructions.docx <https://docs.google.com/document/d/1fiCchI4QCV9sEl12QHM-Uz92NtXfRSHl/edit>`_. Store quote/PO used for order in google drive, following existing naming conventions (ask lab member in charge of ordering for help with file organization and filling out PO if needed).
 
 **Plasmidsaurus (for plasmid sequencing)**: Refer to `/Common/Wet Lab/Plasmid Sequencing Ordering Protocol.docx <https://docs.google.com/document/d/18hqZ1pRqJsHudFvito9hqyTWR5H7WvVR/edit?usp=sharing&ouid=113113225958146260138&rtpof=true&sd=true>`_
 
