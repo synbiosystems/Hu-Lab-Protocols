@@ -21,13 +21,15 @@ If anything you need is not in this sheet, search these companies first (log in 
 .. admonition:: Responsibility
     :class: important
 
-    For companies that allow web-quote generation and for Amazon, creating the quote falls under each individual lab member's responsibility. Once contacting sales reps is necessary, the responsibility falls to the lab member in charge of ordering. In that case, send that lab member all necessary information (catalog numbers, quantities) so that he/she can request a quote. 
+    For companies that allow web-quote generation and for Amazon/hp/HD, creating the quote falls under each individual lab member's responsibility. Once contacting sales reps is necessary, the responsibility falls to the lab member in charge of ordering. In that case, send that lab member all necessary information (catalog numbers, quantities) so that he/she can request a quote. 
 
 **Fisher Scientific, Sigma-Aldrich, NEB**: Log in with lab credentials. Create a shopping cart and generate a web quote. This typically produces a contract-priced, tax-exempt quote. If tax is applied to the quote, contact sales and request a tax-exempt quote.
 
 **VWR**: Contact sales rep through lab email to request a quote.
 
 **Amazon**: In a word document, assemble item names, hyperlinks, ASINs (Amazon Standard Identification Number, available if you scroll down and expand 'Item Details'), prices, quantities, and screenshots of each item. This serves as the quote for later submissions to business office.
+
+**HD or hp**: Same as Amazon. Make a word doc with all information. This is sufficient for business office.
 
 **Twist (for gBlocks)**: Exception: Individual lab member's responsibility. Refer to `/Common/Wet Lab/G-Block Ordering Instructions.docx <https://docs.google.com/document/d/1fiCchI4QCV9sEl12QHM-Uz92NtXfRSHl/edit>`_. Store quote/PO used for order in google drive, following existing naming conventions (ask lab member in charge of ordering for help with file organization and filling out PO if needed).
 
