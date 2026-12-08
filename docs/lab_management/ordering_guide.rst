@@ -35,7 +35,7 @@ If anything you need is not in this sheet, search these companies first (log in 
 
 **Plasmidsaurus (for plasmid sequencing)**: Refer to `/Common/Wet Lab/Plasmid Sequencing Ordering Protocol.docx <https://docs.google.com/document/d/18hqZ1pRqJsHudFvito9hqyTWR5H7WvVR/edit?usp=sharing&ouid=113113225958146260138&rtpof=true&sd=true>`_
 
-**Sigma-Aldrich (for primers)**: Log into Sigma-Aldrich with lab credentials. Navigate to Products --> Molecular Biology and Functional Genomics --> Oligos, qPCR probes, and peptides --> Custom pre-designed DNA Oligos & qPCR Probes.
+**Sigma-Aldrich (for primers)**: Log into Sigma-Aldrich with lab credentials. Navigate to Products --> Molecular Biology and Functional Genomics --> Oligos, qPCR probes, and peptides --> Custom pre-designed DNA Oligos & qPCR Probes. Enter primer name and sequence. Select smallest synthesis scale (0.025 or 0.05, depending on length). Select Desalt and Dry. In shipping, include attention to Dr. Chelsea Hu.
 
 **Other Vendors** (e.g. BioRad, RPI, USP) : If no web-quote generation is available, contact the vendor's sales department to request a tax-exempt order quote.
 
